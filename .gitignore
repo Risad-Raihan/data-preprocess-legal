@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Output files (but include our generated markdowns)
+# output_markdowns/ - commented out to include markdowns
+*.md
+!README*.md
+!output_markdowns/*.md
+
+# Temporary files
+tmp_images/
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (if downloaded locally)
+.cache/
+models/
+
+# Notebook (we have the Python script instead)
+OCR-latest-deepseek.ipynb
+
+# Large zip files
+*.zip
+
+# PDFs (source files - too large for repo)
+tax_related_data/*.pdf
+
+# Extra documentation files (keep only README.md)
+JUPYTER_UPLOAD_GUIDE.md
+QUICK_START.md
+README_RUNPOD.md
+RUNPOD_SETUP.md
+upload_instructions.md
+create_files_on_pod.sh
+upload_to_runpod.sh
+upload_via_scp.sh
+
